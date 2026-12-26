@@ -1,0 +1,10 @@
+.build/
+dist/
+.DS_Store
+*.swp
+*~
+.env
+.env.*
+telegram-bot-token
+telegram-chat-id
+settings.json
