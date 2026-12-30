@@ -20,3 +20,7 @@ Sentinelle is a Mac menu-bar app. It watches the laptop while the Mac is locked 
 6. Choose Turn Guard Mode On from the shield menu or the Guard card. After the arming wait, close the lid or start the screensaver.
 
 The bot token and chat id stay in `~/Library/Application Support/Sentinelle/`. Do not commit those files.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
