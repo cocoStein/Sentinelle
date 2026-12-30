@@ -1,5 +1,5 @@
 import AppKit
-import MacMotionGuardCore
+import SentinelleCore
 
 /// Settings window opened from the shield menu's Settings item.
 /// Later features can add their own section with `addSection(_:)`.

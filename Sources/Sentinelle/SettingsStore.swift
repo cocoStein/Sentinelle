@@ -1,5 +1,5 @@
 import Foundation
-import MacMotionGuardCore
+import SentinelleCore
 
 /// User settings for Sentinelle. Secrets stay in their own 600-mode files.
 struct SentinelleSettings: Equatable {

@@ -1,5 +1,5 @@
 import Foundation
-import MacMotionGuardCore
+import SentinelleCore
 
 /// Sends Telegram messages for Sentinelle.
 /// Token and chat id are read from ~/Library/Application Support/Sentinelle/.

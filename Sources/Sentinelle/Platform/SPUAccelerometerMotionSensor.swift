@@ -1,7 +1,7 @@
 import Foundation
 import IOKit
 import IOKit.hid
-import MacMotionGuardCore
+import SentinelleCore
 
 /// Reads the Apple Silicon MacBook accelerometer exposed as AppleSPUHIDDevice.
 /// Core Motion is unavailable on macOS, so this is the motion path for the M3 target.
@@ -40,7 +40,7 @@ final class SPUAccelerometerMotionSensor: MotionSensing {
         let thread = Thread { [weak self] in
             self?.runSensorLoop()
         }
-        thread.name = "MacMotionGuard.SPUAccelerometer"
+        thread.name = "Sentinelle.SPUAccelerometer"
         thread.start()
         self.thread = thread
     }
@@ -69,7 +69,7 @@ final class SPUAccelerometerMotionSensor: MotionSensing {
               !devices.isEmpty
         else {
             isAvailable = false
-            NSLog("MacMotionGuard: no SPU accelerometer on this Mac")
+            NSLog("Sentinelle: no SPU accelerometer on this Mac")
             return
         }
 
@@ -99,7 +99,7 @@ final class SPUAccelerometerMotionSensor: MotionSensing {
 
         isAvailable = opened > 0
         if opened == 0 {
-            NSLog("MacMotionGuard: accelerometer devices were found but none opened")
+            NSLog("Sentinelle: accelerometer devices were found but none opened")
             return
         }
 

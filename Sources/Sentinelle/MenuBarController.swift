@@ -1,5 +1,5 @@
 import AppKit
-import MacMotionGuardCore
+import SentinelleCore
 
 final class MenuBarController: NSObject, NSMenuDelegate {
     private var statusItem: NSStatusItem!

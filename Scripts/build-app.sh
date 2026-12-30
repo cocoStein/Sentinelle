@@ -12,12 +12,12 @@ if [[ -z "${DEVELOPER_DIR:-}" ]]; then
   fi
 fi
 
-swift build -c release --product MacMotionGuard
+swift build -c release --product Sentinelle
 
 APP="$ROOT/dist/Sentinelle.app"
-rm -rf "$APP" "$ROOT/dist/MacMotionGuard.app"
+rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
-cp "$ROOT/.build/release/MacMotionGuard" "$APP/Contents/MacOS/Sentinelle"
+cp "$ROOT/.build/release/Sentinelle" "$APP/Contents/MacOS/Sentinelle"
 cp "$ROOT/Resources/Info.plist" "$APP/Contents/Info.plist"
 echo -n "APPL????" > "$APP/Contents/PkgInfo"
 chmod +x "$APP/Contents/MacOS/Sentinelle"

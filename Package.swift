@@ -2,23 +2,23 @@
 import PackageDescription
 
 let package = Package(
-    name: "MacMotionGuard",
+    name: "Sentinelle",
     platforms: [
         .macOS(.v14)
     ],
     products: [
-        .library(name: "MacMotionGuardCore", targets: ["MacMotionGuardCore"]),
-        .executable(name: "MacMotionGuard", targets: ["MacMotionGuard"])
+        .library(name: "SentinelleCore", targets: ["SentinelleCore"]),
+        .executable(name: "Sentinelle", targets: ["Sentinelle"])
     ],
     targets: [
         .target(
-            name: "MacMotionGuardCore",
-            path: "Sources/MacMotionGuardCore"
+            name: "SentinelleCore",
+            path: "Sources/SentinelleCore"
         ),
         .executableTarget(
-            name: "MacMotionGuard",
-            dependencies: ["MacMotionGuardCore"],
-            path: "Sources/MacMotionGuard",
+            name: "Sentinelle",
+            dependencies: ["SentinelleCore"],
+            path: "Sources/Sentinelle",
             linkerSettings: [
                 .linkedFramework("AppKit"),
                 .linkedFramework("IOKit"),
@@ -26,9 +26,9 @@ let package = Package(
             ]
         ),
         .testTarget(
-            name: "MacMotionGuardCoreTests",
-            dependencies: ["MacMotionGuardCore"],
-            path: "Tests/MacMotionGuardCoreTests"
+            name: "SentinelleCoreTests",
+            dependencies: ["SentinelleCore"],
+            path: "Tests/SentinelleCoreTests"
         )
     ]
 )

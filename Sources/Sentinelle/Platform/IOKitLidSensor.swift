@@ -1,13 +1,13 @@
 import Foundation
 import IOKit
-import MacMotionGuardCore
+import SentinelleCore
 
 /// Observes lid open/close through IOPMrootDomain `AppleClamshellState`.
 final class IOKitLidSensor: LidSensing {
     var onLidOpened: (() -> Void)?
     private var timer: DispatchSourceTimer?
     private var lastClosed: Bool?
-    private let queue = DispatchQueue(label: "MacMotionGuard.Lid")
+    private let queue = DispatchQueue(label: "Sentinelle.Lid")
 
     var isClosed: Bool? {
         Self.readClamshellClosed()

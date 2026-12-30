@@ -1,5 +1,5 @@
 import Foundation
-import MacMotionGuardCore
+import SentinelleCore
 
 /// Checks that guard mode can actually run before the watch is armed.
 enum ArmingPreflight {

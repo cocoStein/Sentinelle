@@ -1,15 +1,15 @@
 # Sentinelle agent rules
 
-Menu-bar Mac app. Bundle id `local.sentinelle.app`. Source lives in this directory. Installed app is `/Applications/Sentinelle.app`.
+Menu-bar Mac app. Bundle id `local.sentinelle.app`. Source lives in `/Users/corentinsteinhauser/Applications/Sentinelle`. Installed app is `/Applications/Sentinelle.app`.
 
 Read this file before editing. The product spec is outside this tree, in the Sentinelle Project store: `docs/mac-motion-guard-spec.md`. Do not copy secrets into that spec or into any report.
 
 ## Module boundaries
 
-- `Sources/MacMotionGuardCore` — state machine, timing, movement detector, alert text, lock snapshot rules. No AppKit, no Telegram, no files.
-- `Sources/MacMotionGuard` — menu, settings window, login item, and platform adapters.
-- `Sources/MacMotionGuard/Platform` — accelerometer, lid, lock, awake hold, Telegram send.
-- `Tests/MacMotionGuardCoreTests` — core tests. They must not need hardware, the lid, sleep, or Telegram.
+- `Sources/SentinelleCore` — state machine, timing, movement detector, alert text, lock snapshot rules. No AppKit, no Telegram, no files.
+- `Sources/Sentinelle` — menu, settings window, login item, and platform adapters.
+- `Sources/Sentinelle/Platform` — accelerometer, lid, lock, awake hold, Telegram send.
+- `Tests/SentinelleCoreTests` — core tests. They must not need hardware, the lid, sleep, or Telegram.
 - `Scripts/build-app.sh` — release build, ad-hoc sign, install to `/Applications/Sentinelle.app`.
 
 Keep the shield menu and the settings window split: a shield click opens the menu. The settings window opens only from Settings.

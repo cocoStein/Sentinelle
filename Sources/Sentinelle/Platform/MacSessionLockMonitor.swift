@@ -1,7 +1,7 @@
 import AppKit
 import CoreGraphics
 import Foundation
-import MacMotionGuardCore
+import SentinelleCore
 
 /// Tracks lock, screensaver, and successful unlock.
 final class MacSessionLockMonitor: SessionLockSensing {

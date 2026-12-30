@@ -1,7 +1,7 @@
 import Foundation
 import IOKit
 import IOKit.pwr_mgt
-import MacMotionGuardCore
+import SentinelleCore
 
 /// Holds an idle-sleep assertion for the whole guard session, and asks the
 /// power manager not to sleep on lid close while guard mode is on.

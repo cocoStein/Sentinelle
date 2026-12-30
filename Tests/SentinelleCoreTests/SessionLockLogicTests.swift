@@ -1,5 +1,5 @@
 import XCTest
-@testable import MacMotionGuardCore
+@testable import SentinelleCore
 
 final class SessionLockLogicTests: XCTestCase {
     func testScreensaverEndDoesNotUnlockWhileMacStaysLocked() {
